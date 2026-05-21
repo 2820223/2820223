@@ -1,16 +1,14 @@
-## Hi there 👋
+# 💫 About Me:
+O'g'iloy <br><br>I am an Economics major diving deep into Data Science. I love uncovering stories hidden within complex data, tracking market trends, and building models to understand real-world systems. <br><br>Right now, I am focusing on refining my workflows in data preprocessing, exploratory data analysis (EDA), and machine learning modeling, with a strong interest in applying these skills to finance, analytics, and data-driven problem-solving.<br><br>---<br><br>## 🛠️ Tech Stack & Tools<br><br>*   **Languages:** Python, SQL<br>*   **Data Analysis & Prep:** Pandas, NumPy<br>*   **Machine Learning:** Scikit-Learn<br>*   **Web Scraping & Collection:** BeautifulSoup, Selenium<br><br>---<br><br>## 🚀 Featured Projects<br><br>### 📈Tashkent housing market analysis<br>*  I took real estate listings in Tashkent from Uybor.uz, olx. Then, cleaned up the messy text and prices. After performing explatory data analysis, I provide charts showing the average cost in different districts.<br>*   **Tech used:** `Python` `Pandas` `Scikit-Learn` `BeautifulSoup`<br>*   *👉 [Link to Repository](url-here)*<br><br><br>## ⚡ Beyond the Code<br><br>*   📢 **Community:** I'm proud to be an event organizer for the **Women in Tech** organization, helping build inclusive communities and empowering the next generation of women in the tech ecosystem.<br>*   🧠 **Current Focus:** Leveling up my data engineering skills, perfecting my feature engineering workflows, and searching for exciting data science internship opportunities.<br>
 
-<!--
-**2820223/2820223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ogiloybaxodirova28) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+
+---
+[![](https://komarev.com/ghpvc/?username=2820223&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
